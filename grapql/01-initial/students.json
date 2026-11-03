@@ -1,0 +1,7 @@
+[
+  { "id": "1", "name": "Kari Nordmann", "program": "Computer Science", "credits": 45, "email": "kari@uni.no" },
+  { "id": "2", "name": "Ola Olsen", "program": "Law", "credits": 30, "email": "ola@uni.no" },
+  { "id": "3", "name": "Janne Berg", "program": "Medicine", "credits": 60, "email": "janne@uni.no" },
+  { "id": "4", "name": "Per Hansen", "program": "Computer Science", "credits": 15, "email": "per@uni.no" },
+  { "id": "5", "name": "Ingrid Li", "program": "Law", "credits": 52, "email": "ingrid@uni.no" }
+]
